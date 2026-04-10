@@ -1,0 +1,49 @@
+{
+  "company": "AutoStream",
+  "description": "AutoStream is a SaaS platform that provides automated video editing tools for content creators. It uses AI to handle cutting, captions, color grading, and publishing — so creators can focus on content, not editing.",
+  "plans": [
+    {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "features": [
+        "10 videos per month",
+        "720p resolution",
+        "Auto-cut and trim",
+        "Basic color correction",
+        "Email support"
+      ]
+    },
+    {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution",
+        "AI-generated captions",
+        "Advanced color grading",
+        "Priority 24/7 support",
+        "Multi-platform publishing",
+        "Custom branding / watermarks"
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "topic": "Refund Policy",
+      "detail": "No refunds are issued after 7 days from the date of subscription."
+    },
+    {
+      "topic": "Support",
+      "detail": "24/7 customer support is available exclusively on the Pro plan. Basic plan users have access to email support during business hours."
+    },
+    {
+      "topic": "Cancellation",
+      "detail": "Users can cancel their subscription at any time. Access continues until the end of the billing period."
+    },
+    {
+      "topic": "Free Trial",
+      "detail": "AutoStream does not currently offer a free trial, but new users get a 7-day money-back guarantee."
+    }
+  ],
+  "supported_platforms": ["YouTube", "Instagram", "TikTok", "Twitter/X", "Facebook", "LinkedIn"]
+}
